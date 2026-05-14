@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Café Berlin | Frühstück & Kaffee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-flex">
+        <a href="#" class="logo">☕ CAFÉ BERLIN</a>
+        <div class="nav-links">
+            <a href="#menu">Speisekarte</a>
+            <a href="#reservieren">Reservieren</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <h1>Genuss & Entspannung<br>im Herzen Berlins</h1>
+        <p>Frischer Kaffee · Hausgemachte Kuchen · Frühstück den ganzen Tag</p>
+        <button class="btn" id="openReserveBtn">Tisch reservieren</button>
+    </div>
+</section>
+
+<section id="ueber-uns">
+    <div class="container">
+        <h2 class="section-title">Willkommen bei Café Berlin</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Seit 2015 servieren wir in unserer kleinen Rösterei erstklassigen Kaffee und hausgemachte Köstlichkeiten. Wir legen Wert auf Nachhaltigkeit, regionale Zutaten und eine gemütliche Atmosphäre.</p>
+                <p>Ob zum Frühstück, Mittagssnack oder Kaffee am Nachmittag – bei uns findest du genau das Richtige.</p>
+                <p>🌱 Fairtrade · 🧁 Täglich frische Kuchen · 🚲 Fahrradfreundlich</p>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=500&h=350&fit=crop" alt="Café Interieur">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="menu">
+    <div class="container">
+        <h2 class="section-title">Unsere Speisekarte</h2>
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">Alle</button>
+            <button class="category-btn" data-category="coffee">Kaffeespezialitäten</button>
+            <button class="category-btn" data-category="breakfast">Frühstück</button>
+            <button class="category-btn" data-category="cakes">Kuchen & Süßes</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+            <!-- Карточки будут заполнены через JS -->
+        </div>
+    </div>
+</section>
+
+<section id="reservieren">
+    <div class="container">
+        <h2 class="section-title">Tisch reservieren</h2>
+        <div class="reserve-card">
+            <div class="reserve-info">
+                <p>📞 Oder ruf uns einfach an: <strong>+49 1578 2028548</strong></p>
+                <p>📍 Adresse: Oranienburger Str. 42, 10117 Berlin</p>
+                <p>🕒 Öffnungszeiten: Mo–Fr 8:00–20:00, Sa–So 9:00–18:00</p>
+            </div>
+            <form id="reserveForm" class="reserve-form">
+                <div class="form-group"><input type="text" id="resName" placeholder="Name" required></div>
+                <div class="form-group"><input type="tel" id="resPhone" placeholder="Telefon" required></div>
+                <div class="row-2">
+                    <div class="form-group"><input type="date" id="resDate" required></div>
+                    <div class="form-group"><input type="time" id="resTime" required></div>
+                </div>
+                <div class="form-group"><input type="number" id="resGuests" placeholder="Anzahl Gäste" min="1" max="20" required></div>
+                <div class="form-group"><textarea id="resMessage" rows="2" placeholder="Ihre Wünsche (z.B. Fensterplatz)"></textarea></div>
+                <button type="submit" class="submit-btn">📅 Reservierung abschicken</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section id="kontakt">
+    <div class="container">
+        <h2 class="section-title">Kontakt & Anfahrt</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Adresse:</strong> Oranienburger Str. 42, 10117 Berlin</p>
+                <p><i class="fas fa-phone"></i> <strong>Telefon:</strong> <a href="tel:+4915782028548">+49 1578 2028548</a></p>
+                <p><i class="fas fa-envelope"></i> <strong>E-Mail:</strong> <a href="mailto:info@cafeberlin.de">info@cafeberlin.de</a></p>
+                <p><i class="fas fa-clock"></i> <strong>Öffnungszeiten:</strong><br>Mo–Fr 8:00 – 20:00<br>Sa–So 9:00 – 18:00</p>
+            </div>
+            <div class="map-placeholder">
+                <iframe src="https://maps.google.com/maps?q=Oranienburger%20Str.%2042%2C%2010117%20Berlin&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0; border-radius: 24px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>☕ Website erstellt von <strong>Nikita Pykhtin (15) aus Würzburg</strong></p>
+        <p class="footer-contact">📧 <a href="mailto:nikitalay67@gmail.com">nikitalay67@gmail.com</a> • 🎮 <a href="http://my-game-hub-layout.vercel.app" target="_blank">Mein Portfolio</a></p>
+    </div>
+</footer>
+
+<!-- Модальное окно для подтверждения -->
+<div id="reserveModal" class="modal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeReserveModal">&times;</button>
+        <h3>✔️ Reservierung eingegangen</h3>
+        <p>Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
